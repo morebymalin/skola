@@ -72,14 +72,6 @@ export const skattjakter = [
         hint: "Vad heter djuren på engelska?"
       },
       {
-        id: 7,
-        type: "letters",
-        img: "/skattjakt/nissejakten/nisse6.jpg",
-        prompt: "Hjälp nissen att lösa rebusen.",
-        answer: "JULGRANSPYNT",
-        hint: "Hitta ett ord för varje bild och ta bort de bokstäver som står bredvid bilden."
-      },
-      {
         id: 8,
         type: "letters",
         img: "/skattjakt/nissejakten/nisse7.jpg",
@@ -95,14 +87,6 @@ export const skattjakter = [
         answer: "JULKLAPP",
         hint: "Finns det något nära nissen som hon kan klättra på?"
       },
-      {
-        id: 10,
-        type: "letters",
-        img: "/skattjakt/nissejakten/nisse9.jpg",
-        prompt: "Hjälp nissen att lösa det hemliga meddelandet.",
-        answer: "AEIOUYÅÄÖ",
-        hint: "Byt ut frågetecknen mot vokaler."
-      }
     ]
   },
 
