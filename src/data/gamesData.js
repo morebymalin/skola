@@ -19,7 +19,7 @@ export const skattjakter = [
   {
     id: 1,
     name: "NISSEJAKTEN",
-    introImg: "/skattjakt/nissejakten/introbild.jpg",
+    introImg: "/skattjakt/nissejakten/introbild1.jpg",
     finishImg: "/skattjakt/nissejakten/grattistomten.jpg",
     
     questions: [
@@ -44,7 +44,7 @@ export const skattjakter = [
         type: "letters",
         img: "/skattjakt/nissejakten/nisse2.jpg",
         prompt: "Hjälp nissen att hitta och räkna alla saxar.",
-        answer: "TJUGOSJU",
+        answer: ["TJUGOSJU", "27"]
         hint: "Kom ihåg att använda bokstäver."
       },
       {
@@ -72,15 +72,15 @@ export const skattjakter = [
         hint: "Vad heter djuren på engelska?"
       },
       {
-        id: 8,
+        id: 7,
         type: "letters",
         img: "/skattjakt/nissejakten/nisse7.jpg",
         prompt: "Hjälp nissen att hitta alla tejprullar.",
-        answer: "FJORTON",
+        answer: ["14", "FJORTON"],
         hint: "Kom ihåg att använda bokstäver."
       },
       {
-        id: 9,
+        id: 8,
         type: "letters",
         img: "/skattjakt/nissejakten/nisse8.jpg",
         prompt: "Hjälp nissen att hitta något att klättra på.",
