@@ -44,7 +44,7 @@ export const skattjakter = [
         type: "letters",
         img: "/skattjakt/nissejakten/nisse2.jpg",
         prompt: "Hjälp nissen att hitta och räkna alla saxar.",
-        answer: ["TJUGOSJU", "27"]
+        answer: ["TJUGOSJU", "27"],
         hint: "Kom ihåg att använda bokstäver."
       },
       {
